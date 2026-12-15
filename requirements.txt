@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+pandas
+joblib
+scikit-learn==1.9.1
+httpx
+pydantic
